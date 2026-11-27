@@ -86,11 +86,4 @@ where not only each fingertip is detected but also each finger is classified.
 <p align="center">
   <img src="https://user-images.githubusercontent.com/37298971/60171964-85f6b900-982d-11e9-8f20-af40be2172f8.jpg">
 </p>
-
-## Contact Me! 🐛📢🌎🚩🚧:mailbox_with_mail:
-<p>
-  If you have any queries or concerns, please feel free to <a href=https://mahmudulalam.github.io/#contact>contact me</a>.
-</p>
-## Modern webcam demo (added)
-
-For an easier current webcam demonstration, see [`modern/`](modern/README.md). It uses MediaPipe landmarks and OpenCV with heuristic gesture labels. This companion does not replace the original trained CNN. Install with `python -m pip install -r modern/requirements.txt`, then run `python modern/webcam_gestures.py`.
+panion does not replace the original trained CNN. Install with `python -m pip install -r modern/requirements.txt`, then run `python modern/webcam_gestures.py`.
